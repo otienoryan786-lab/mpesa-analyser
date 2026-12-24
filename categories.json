@@ -1,0 +1,10 @@
+{
+  "Charges": ["charge"],
+  "Rent": ["rent", "landlord"],
+  "Airtime": ["airtime", "bundles", "bundle"],
+  "Transport": ["matatu", "boda", "uber", "bolt"],
+  "Food": ["supermarket", "naivas", "quickmart", "lunch", "hotel"],
+  "Utilities": ["kplc", "water", "zuku"],
+  "Family": ["mum", "dad", "parent"],
+  "Cash": ["withdrawal"]
+}

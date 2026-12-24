@@ -1,0 +1,13 @@
+Receipt No.,Completion Time,Details,Transaction Status,Paid In,Withdrawn
+DEMO001,2026-10-01 09:00:00,Salary from employer,Completed,"25,000.00",
+DEMO002,2026-10-02 10:00:00,Pay Bill to Landlord Rent,Completed,,"-8,000.00"
+DEMO002,2026-10-02 10:00:00,Pay Bill Charge,Completed,,-67.00
+DEMO003,2026-10-05 17:30:00,Naivas Supermarket,Completed,,"-2,350.00"
+DEMO004,2026-10-09 08:10:00,Boda ride,Completed,,-150.00
+DEMO005,2026-11-01 09:00:00,Salary from employer,Completed,"25,000.00",
+DEMO006,2026-11-02 10:00:00,Pay Bill to Landlord Rent,Completed,,"-8,000.00"
+DEMO007,2026-11-04 12:00:00,Airtime Purchase,Failed,,-500.00
+DEMO008,2026-11-07 14:00:00,KPLC Prepaid token,Completed,,"-1,000.00"
+DEMO009,2026-11-15 13:00:00,Customer Withdrawal At Agent,Completed,,"-3,000.00"
+DEMO009,2026-11-15 13:00:00,Withdrawal Charge,Completed,,-52.00
+DEMO010,2026-11-20 19:00:00,Send money to Mum,Completed,,"-2,000.00"
